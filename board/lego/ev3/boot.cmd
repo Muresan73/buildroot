@@ -25,8 +25,8 @@ else
     echo "U-Boot 2026.10 detected, booting kernel"
 
     fatload mmc 0:1 0xC0007FC0 uImage
-    fatload mmc 0:1 0xC0800000 da850-lego-ev3.dtb
-    bootm 0xC0007FC0 - 0xC0800000
+    fatload mmc 0:1 0xC2000000 da850-lego-ev3.dtb
+    bootm 0xC0007FC0 - 0xC2000000
 
 
 fi
