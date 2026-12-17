@@ -1,3 +1,19 @@
+# Ev3 setup
+
+## To build
+```
+make lego_ev3_defconfig # pull the configs
+make # build the image
+```
+
+Built image location is: output/images/sdcard.img
+
+I recommend using a `local.mk` file to override the linux kernel location to a local repo ( if exists )
+```
+LINUX_OVERRIDE_SRCDIR = /home/builder/work/ev3-kernel
+```
+---
+
 Buildroot is a simple, efficient and easy-to-use tool to generate embedded
 Linux systems through cross-compilation.
 
